@@ -6,7 +6,7 @@
 Доработка представляет собой программный софт для АТ, КА и РЦУСа, который добавляет 2 принципиально новые функции для поиска и установления связи<img width="1296" height="1645" alt="4_1" src="https://github.com/user-attachments/assets/3b926eb9-579d-44cc-bf07-b8bd0bfbb36a" />
 Более понятное представление в виде диаграммы<img width="1601" height="959" alt="4" src="https://github.com/user-attachments/assets/5d4ba7b0-af13-426b-ab29-6602176623e9" />
 
-### Результаты моделирования
+### Результаты моделирования 
 Рисунок 1 - Целевой сценарий<img width="2560" height="1271" alt="1" src="https://github.com/user-attachments/assets/5102d17d-9502-4e61-ac1c-c37ee90f1b76" />
 Рисунок 2 - Ground-tracks LEO<img width="2560" height="1271" alt="2" src="https://github.com/user-attachments/assets/326de6d4-b054-4604-8857-687f994cca5e" />
 Рисунок 3 - Доступность LEO<img width="2560" height="1271" alt="3" src="https://github.com/user-attachments/assets/9afed8fb-6f9a-4131-8108-632945f67007" />
